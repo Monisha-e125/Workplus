@@ -1,4 +1,6 @@
 require('dotenv').config();
+console.log("Current directory:", process.cwd());
+console.log("Loaded MONGODB_URI:", process.env.MONGODB_URI);
 
 const app = require('./src/app');
 const { connectDB } = require('./src/config/database');
